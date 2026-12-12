@@ -21,6 +21,8 @@ are no models to download).
   (Wi-Fi, contact, link ...). A link can be opened, or turned into a new code.
 - Dark mode: **View > Theme**.
 
+<img width="1920" height="1051" alt="QR" src="https://github.com/user-attachments/assets/b20090c2-14ba-461f-8fca-fa13465b3b73" />
+
 ## How to run it (Windows)
 
 1. Double-click `install_and_run.bat` the first time. It uses your Python 3.11 to 3.13 if you have one; otherwise it
